@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "ChatGPT Mermaid Renderer",
+    "version": "0.1.0",
+    "description": "Renders Mermaid code blocks inside ChatGPT.",
+    "permissions": [],
+    "host_permissions": [
+      "https://chatgpt.com/*",
+      "https://chat.openai.com/*",
+      "https://*.openai.com/*"
+    ],
+    "content_scripts": [
+      {
+        "matches": [
+          "https://chatgpt.com/*",
+          "https://chat.openai.com/*",
+          "https://*.openai.com/*"
+        ],
+        "js": ["dist/content.js"],
+        "run_at": "document_idle"
+      }
+    ]
+  }
+  
